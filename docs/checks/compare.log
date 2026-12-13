@@ -1,0 +1,10 @@
+﻿--- command: python tools\compare_answers.py --expected tests\cases\expected_answers.txt --actual docs\checks\actual_answers.txt
+expected_file=tests/cases/expected_answers.txt
+actual_file=docs/checks/actual_answers.txt
+expected_lines=42
+actual_lines=42
+expected_sha256=c6b3ab57fcb2f084
+actual_sha256=c6b3ab57fcb2f084
+diff_lines=0
+changed_lines=0
+RESULT=MATCH

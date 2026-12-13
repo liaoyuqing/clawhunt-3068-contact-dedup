@@ -1,0 +1,35 @@
+cluster_id,scenario,record_id,name,mobile,email,company_match_key,title,origin,updated_at,note
+C01,shared_phone,CONTACT-0001,陈一鸣,13800138000,,MK-1001,招商经理,file,2026-03-02,总机号关联的第一个姓名
+C01,shared_phone,CONTACT-0002,李思远,13800138000,,MK-1002,运营总监,file,2026-03-03,同一总机号关联的第二个姓名
+C01,shared_phone,CONTACT-0003,周文彬,13800138000,,MK-1003,财务经理,file,2026-03-04,同一总机号关联的第三个姓名
+C01,shared_phone,CONTACT-0004,陈一鸣,13800138000,,MK-1004,招商经理,file,2026-03-05,与首条同名但企业不同 号码仍退出自动匹配
+C02,shared_phone,CONTACT-0005,赵磊,13800138002,,MK-1005,销售经理,file,2026-02-01,同号仅两个姓名 未达共用阈值
+C02,shared_phone,CONTACT-0006,钱进,13800138002,,MK-1006,销售专员,file,2026-02-02,同号第二个姓名
+C03,same_name_same_company,CONTACT-0007,张总,,,MK-1007,,file,2026-01-10,称谓姓名 无号码无邮箱
+C03,same_name_same_company,CONTACT-0008,张三,,,MK-1007,,file,2026-01-11,同企业真实姓名 不应与称谓配对
+C04,same_name_same_company,CONTACT-0009,王女士,,,MK-1008,会员,file,2026-01-12,同名同企业且两条都是称谓形式
+C04,same_name_same_company,CONTACT-0010,王女士,,,MK-1008,会员,file,2026-01-13,同名同企业且两条都是称谓形式
+C05,same_mobile_diff_name,CONTACT-0011,李经理,13900001005,,MK-1009,,existing,2026-02-10,称谓姓名 与下条同号
+C05,same_mobile_diff_name,CONTACT-0012,李明,13900001005,,MK-1009,招商总监,file,2026-02-11,同号真实姓名
+C06,same_name_diff_company,CONTACT-0013,王伟,13900002001,wangwei.mk1010@example.com,MK-1010,项目经理,file,2026-03-20,同名但企业不同号码不同
+C06,same_name_diff_company,CONTACT-0014,王伟,13900002002,wangwei.mk1011@example.com,MK-1011,项目经理,file,2026-03-21,同名但企业不同号码不同
+C07,same_mobile_same_company,CONTACT-0015,刘洋,13900003001,liuyang.mk1012@example.com,MK-1012,运营主管,existing,2025-11-02,系统内已有联系人
+C07,same_mobile_same_company,CONTACT-0016,刘洋,13900003001,liuyang.mk1012@example.com,MK-1012,运营主管,file,2026-03-11,同号同企业同邮箱
+C07,same_mobile_same_company,CONTACT-0017,刘洋,13900003001,,MK-1012,运营主管,file,2026-03-12,同号同企业无邮箱
+C08,same_mobile_diff_company,CONTACT-0018,孙浩,13900004001,,MK-1013,会员经理,existing,2025-12-20,系统内已有记录 原企业
+C08,same_mobile_diff_company,CONTACT-0019,孙浩,13900004001,sunhao.mk1014@example.com,MK-1014,招商经理,file,2026-04-02,同号换企业 需保留任职历史
+C09,same_mobile_diff_name,CONTACT-0020,吴昊,13900005001,,MK-1015,会员,file,2026-02-01,同号不同姓名 未达共用阈值
+C09,same_mobile_diff_name,CONTACT-0021,吴敏,13900005001,,MK-1016,会员,file,2026-02-02,同号不同姓名 未达共用阈值
+C10,same_email,CONTACT-0022,黄磊,13900006001,huanglei.mk1017@example.com,MK-1017,招商经理,file,2026-05-03,同号链首位
+C10,same_email,CONTACT-0023,黄磊,13900006001,huanglei.alt@example.com,MK-1017,招商经理,file,2026-05-01,与首条同号 与末条同邮箱
+C10,same_email,CONTACT-0024,黄蕾,13900006009,huanglei.alt@example.com,MK-1018,运营专员,file,2026-05-02,与中条同邮箱 传递成簇
+C11,same_email,CONTACT-0025,何静,,HeJing.MK1019@Example.COM,MK-1019,会员,existing,2025-10-01,邮箱大小写混合
+C11,same_email,CONTACT-0026,何静,,hejing.mk1019@example.com,MK-1019,会员,file,2026-03-15,邮箱转小写后相同
+C12,same_name_same_company,CONTACT-0027,马涛,,,MK-1020,总监,file,2026-01-20,同名同企业 无号码无邮箱
+C12,same_name_same_company,CONTACT-0028,马涛,,,MK-1020,经理,file,2026-01-21,同名同企业 无号码无邮箱
+C13,same_mobile_same_company,CONTACT-0029,邓超,＋86 139-0000-6002,,MK-1021,会员,file,2026-02-05,号码含全角加号空格与连字符
+C13,same_mobile_same_company,CONTACT-0030,邓超,13900006002,,MK-1021,会员,file,2026-02-06,号码为纯数字
+C14,same_name_same_company,CONTACT-0031,张　三,,,MK-1022,会员,file,2026-01-25,姓名含全角空格
+C14,same_name_same_company,CONTACT-0032,张三,,,MK-1022,会员,file,2026-01-26,姓名无空格
+C15,same_name_same_company,CONTACT-0033,Alan Chen,,,MK-1023,会员,file,2026-01-28,英文名首字母大写
+C15,same_name_same_company,CONTACT-0034,alan  chen,,,MK-1023,会员,file,2026-01-29,英文名全小写且多空格

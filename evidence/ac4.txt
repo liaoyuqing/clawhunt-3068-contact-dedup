@@ -1,0 +1,9 @@
+company_changed=1
+name_conflict=0
+cluster=C08 scenario=same_mobile_diff_company rows=2
+CLUSTER|C08|rows=2|new=1|existing=1|groups=1|same_person=1|suspected=0|issues=1
+GROUP|C08|G001|same_person|1.00|mobile:13900004001|CONTACT-0018,CONTACT-0019|CONTACT-0019|requires_manual=false
+ISSUE|C08|CONTACT_COMPANY_CHANGED|CONTACT-0018|mobile=13900004001 company=MK-1013 -> MK-1014
+scenarios=7
+scenario_names=shared_phone,same_name_same_company,same_mobile_diff_name,same_name_diff_company,same_mobile_same_company,same_mobile_diff_company,same_email
+scenario_batches=C01,C02,C03,C04,C05,C06,C07,C08,C09,C10,C11,C12,C13,C14,C15

@@ -1,0 +1,5 @@
+groups=0 issues=0
+CONTACT-0013|name=王伟|mobile=13900002001|email=wangwei.mk1010@example.com|company=MK-1010
+CONTACT-0014|name=王伟|mobile=13900002002|email=wangwei.mk1011@example.com|company=MK-1011
+cluster=C06 scenario=same_name_diff_company rows=2
+CLUSTER|C06|rows=2|new=2|existing=0|groups=0|same_person=0|suspected=0|issues=0

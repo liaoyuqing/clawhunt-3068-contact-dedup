@@ -1,0 +1,9 @@
+shared=13800138000 names=3 groups=0
+shared_phone_issues=4
+auto_matched=0
+cluster=C01 scenario=shared_phone rows=4
+CLUSTER|C01|rows=4|new=4|existing=0|groups=0|same_person=0|suspected=0|issues=4
+ISSUE|C01|SHARED_PHONE|CONTACT-0001|mobile=13800138000 names=3
+ISSUE|C01|SHARED_PHONE|CONTACT-0002|mobile=13800138000 names=3
+ISSUE|C01|SHARED_PHONE|CONTACT-0003|mobile=13800138000 names=3
+ISSUE|C01|SHARED_PHONE|CONTACT-0004|mobile=13800138000 names=3

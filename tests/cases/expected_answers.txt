@@ -1,0 +1,42 @@
+CLUSTER|C01|rows=4|new=4|existing=0|groups=0|same_person=0|suspected=0|issues=4
+ISSUE|C01|SHARED_PHONE|CONTACT-0001|mobile=13800138000 names=3
+ISSUE|C01|SHARED_PHONE|CONTACT-0002|mobile=13800138000 names=3
+ISSUE|C01|SHARED_PHONE|CONTACT-0003|mobile=13800138000 names=3
+ISSUE|C01|SHARED_PHONE|CONTACT-0004|mobile=13800138000 names=3
+CLUSTER|C02|rows=2|new=2|existing=0|groups=1|same_person=1|suspected=0|issues=2
+GROUP|C02|G001|same_person|1.00|mobile:13800138002|CONTACT-0005,CONTACT-0006|CONTACT-0006|requires_manual=false
+ISSUE|C02|CONTACT_COMPANY_CHANGED|CONTACT-0005|mobile=13800138002 company=MK-1005 -> MK-1006
+ISSUE|C02|CONTACT_NAME_CONFLICT|CONTACT-0005|name=赵磊 master=钱进
+CLUSTER|C03|rows=2|new=2|existing=0|groups=0|same_person=0|suspected=0|issues=1
+ISSUE|C03|NAME_IS_TITLE|CONTACT-0007|name=张总 suffix=总
+CLUSTER|C04|rows=2|new=2|existing=0|groups=0|same_person=0|suspected=0|issues=2
+ISSUE|C04|NAME_IS_TITLE|CONTACT-0009|name=王女士 suffix=女士
+ISSUE|C04|NAME_IS_TITLE|CONTACT-0010|name=王女士 suffix=女士
+CLUSTER|C05|rows=2|new=1|existing=1|groups=1|same_person=1|suspected=0|issues=2
+GROUP|C05|G001|same_person|1.00|mobile:13900001005|CONTACT-0011,CONTACT-0012|CONTACT-0012|requires_manual=false
+ISSUE|C05|CONTACT_NAME_CONFLICT|CONTACT-0011|name=李经理 master=李明
+ISSUE|C05|NAME_IS_TITLE|CONTACT-0011|name=李经理 suffix=经理
+CLUSTER|C06|rows=2|new=2|existing=0|groups=0|same_person=0|suspected=0|issues=0
+CLUSTER|C07|rows=3|new=2|existing=1|groups=1|same_person=1|suspected=0|issues=0
+GROUP|C07|G001|same_person|0.95|mobile:13900003001|CONTACT-0015,CONTACT-0016,CONTACT-0017|CONTACT-0016|requires_manual=false
+CLUSTER|C08|rows=2|new=1|existing=1|groups=1|same_person=1|suspected=0|issues=1
+GROUP|C08|G001|same_person|1.00|mobile:13900004001|CONTACT-0018,CONTACT-0019|CONTACT-0019|requires_manual=false
+ISSUE|C08|CONTACT_COMPANY_CHANGED|CONTACT-0018|mobile=13900004001 company=MK-1013 -> MK-1014
+CLUSTER|C09|rows=2|new=2|existing=0|groups=1|same_person=1|suspected=0|issues=2
+GROUP|C09|G001|same_person|1.00|mobile:13900005001|CONTACT-0020,CONTACT-0021|CONTACT-0021|requires_manual=false
+ISSUE|C09|CONTACT_COMPANY_CHANGED|CONTACT-0020|mobile=13900005001 company=MK-1015 -> MK-1016
+ISSUE|C09|CONTACT_NAME_CONFLICT|CONTACT-0020|name=吴昊 master=吴敏
+CLUSTER|C10|rows=3|new=3|existing=0|groups=1|same_person=1|suspected=0|issues=2
+GROUP|C10|G001|same_person|0.95|mobile:13900006001|CONTACT-0022,CONTACT-0023,CONTACT-0024|CONTACT-0022|requires_manual=false
+ISSUE|C10|CONTACT_COMPANY_CHANGED|CONTACT-0024|mobile=13900006001 company=MK-1018 -> MK-1017
+ISSUE|C10|CONTACT_NAME_CONFLICT|CONTACT-0024|name=黄蕾 master=黄磊
+CLUSTER|C11|rows=2|new=1|existing=1|groups=1|same_person=1|suspected=0|issues=0
+GROUP|C11|G001|same_person|0.95|email:hejing.mk1019@example.com|CONTACT-0025,CONTACT-0026|CONTACT-0026|requires_manual=false
+CLUSTER|C12|rows=2|new=2|existing=0|groups=1|same_person=0|suspected=1|issues=0
+GROUP|C12|G001|suspected|0.60|name_company:马涛@MK-1020|CONTACT-0027,CONTACT-0028|CONTACT-0028|requires_manual=true
+CLUSTER|C13|rows=2|new=2|existing=0|groups=1|same_person=1|suspected=0|issues=0
+GROUP|C13|G001|same_person|1.00|mobile:13900006002|CONTACT-0029,CONTACT-0030|CONTACT-0030|requires_manual=false
+CLUSTER|C14|rows=2|new=2|existing=0|groups=1|same_person=0|suspected=1|issues=0
+GROUP|C14|G001|suspected|0.60|name_company:张三@MK-1022|CONTACT-0031,CONTACT-0032|CONTACT-0032|requires_manual=true
+CLUSTER|C15|rows=2|new=2|existing=0|groups=1|same_person=0|suspected=1|issues=0
+GROUP|C15|G001|suspected|0.60|name_company:alan chen@MK-1023|CONTACT-0033,CONTACT-0034|CONTACT-0034|requires_manual=true

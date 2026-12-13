@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.venv/
+temp/
+
+# platform order snapshots and local bookkeeping stay out of the public repo
+PROBLEM.json
+REQUIREMENT.md
+session-id.txt

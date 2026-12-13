@@ -1,0 +1,13 @@
+title_suffix 张总=总 张总工=总工 赵工=工 王女士=女士 李经理=经理
+title_records=CONTACT-0007
+groups=0
+name_channel_edges=0
+same_mobile_group_kept=1
+cluster=C03 scenario=same_name_same_company rows=2
+CLUSTER|C03|rows=2|new=2|existing=0|groups=0|same_person=0|suspected=0|issues=1
+ISSUE|C03|NAME_IS_TITLE|CONTACT-0007|name=张总 suffix=总
+cluster=C05 scenario=same_mobile_diff_name rows=2
+CLUSTER|C05|rows=2|new=1|existing=1|groups=1|same_person=1|suspected=0|issues=2
+GROUP|C05|G001|same_person|1.00|mobile:13900001005|CONTACT-0011,CONTACT-0012|CONTACT-0012|requires_manual=false
+ISSUE|C05|CONTACT_NAME_CONFLICT|CONTACT-0011|name=李经理 master=李明
+ISSUE|C05|NAME_IS_TITLE|CONTACT-0011|name=李经理 suffix=经理
