@@ -1,5 +1,6 @@
 $env:PYTHONUTF8='1'; $env:PYTHONIOENCODING='utf-8'; $env:PYTHONPATH=''
 New-Item -ItemType Directory -Force -Path docs\checks | Out-Null
+Remove-Item -Force docs\checks\*.log -ErrorAction SilentlyContinue
 
 $s = @'
 python -m compileall -q contact_dedup tests tools
@@ -41,7 +42,7 @@ Get-Content docs\checks\pytest.log -Tail 3
 Write-Output "--- compare"
 Get-Content docs\checks\compare.log
 Write-Output "--- counts"
-$t = Get-Content docs\checks\actual_answers.txt
+$t = [System.IO.File]::ReadAllLines("$PWD\docs\checks\actual_answers.txt") | Where-Object { $_.Trim() -ne '' }
 Write-Output "actual_lines=$($t.Count)"
 Write-Output "group_lines=$(($t | Select-String '^GROUP').Count)"
 Write-Output "issue_lines=$(($t | Select-String '^ISSUE').Count)"

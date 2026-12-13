@@ -1,7 +1,8 @@
-"""Line by line comparison of the run output with the expected answers.
+"""Diff the canonical run output against the expected answers.
 
-Exit code 0 means the two files are identical after stripping blank lines;
-1 means they differ and the unified diff is printed.
+Comparison and the printed fingerprint both work on normalised lines, so the
+result is the same whether the files were checked out with CRLF or LF endings.
+Exit code 0 means identical, 1 means the unified diff is printed below.
 """
 
 from __future__ import annotations
@@ -12,12 +13,13 @@ import hashlib
 from pathlib import Path
 
 
-def digest(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()[:16]
-
-
 def read_lines(path: Path) -> list[str]:
     return [line.rstrip() for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def digest(lines: list[str]) -> str:
+    """Fingerprint of the normalised content, independent of line endings."""
+    return hashlib.sha256("\n".join(lines).encode("utf-8")).hexdigest()[:16]
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -41,8 +43,8 @@ def main(argv: list[str] | None = None) -> int:
     print(f"actual_file={actual_path.as_posix()}")
     print(f"expected_lines={len(expected)}")
     print(f"actual_lines={len(actual)}")
-    print(f"expected_sha256={digest(expected_path)}")
-    print(f"actual_sha256={digest(actual_path)}")
+    print(f"expected_sha256={digest(expected)}")
+    print(f"actual_sha256={digest(actual)}")
     print(f"diff_lines={len(diff)}")
     print(f"changed_lines={len(changed)}")
     if diff:
