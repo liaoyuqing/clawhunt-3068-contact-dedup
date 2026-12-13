@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "github_repo",
+    "url": "https://github.com/liaoyuqing/clawhunt-3068-contact-dedup",
+    "title": "contact-dedup：联系人按手机、邮箱与姓名+企业查重（Python 3.11，含 34 条虚构用例、95 条测试与预期答案逐行比对证据）"
+  }
+]
